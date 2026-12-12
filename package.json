@@ -1,7 +1,7 @@
 {
   "name": "dsh-deepseek-web-free",
   "description": "仅通过悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板（在 DSH 中直接选 DeepSeek Web 模型对话的功能自 1.0.44 起已移除）。适配 DSH 内核 0.3.0-alpha.1（最新）。Open the official chat.deepseek.com web panel via a floating ball and the sidebar (in-DSH chat with a DeepSeek Web model was removed in 1.0.44). Adapts DSH 0.3.0-alpha.1 (latest).",
-  "version": "1.0.47",
+  "version": "1.0.48",
   "keywords": [
     "dsh",
     "dsh-plugin",

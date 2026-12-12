@@ -1,3 +1,9 @@
+## 1.0.48 (2026-12-12) — 适配内核 0.3.0-alpha.1（最新）· 插件 1.0.48：修复 README 失效图引用
+
+- 删除 README 第 133 行对 `docs/assets/showcase-panel-toggle.png` 的引用（该图在 c445a50 换图时已删除，GitHub 与 npm 页面均 404）。
+- 其余与 1.0.47 一致：`engines.dsh >=0.2.0-rc.1 <0.4.0-0` 覆盖 0.3.x，兼容 DSH 内核 0.3.0-alpha.1。
+- 代码零改动（lib 未重建）；安装后仍需彻底退出客户端再启动。
+
 ## 1.0.47 (2026-12-12) — 适配内核 0.3.0-alpha.1（最新）· 插件 1.0.47：声明 engines.dsh 覆盖 0.3.x，消除「与 DSH 0.3.0-alpha.1 不兼容」误报
 
 - 根因：官方 DSH 0.3.0-alpha.1 桌面端（`@deepseek-ai/dsh-app-boot@0.3.0-alpha.1`）的兼容性判定 = `engines.dsh` 优先；无 `engines.dsh` 时逐个校验 `peerDependencies` 中 `@deepseek-ai/dsh*` 是否满足运行时版本。本插件此前无 `engines.dsh`，且 6 个 dsh peer 上限写死 `<0.3.0-0`，运行时 0.3.0-alpha.1 不满足 → 插件管理器 / 插件市场全部显示「与 DSH 0.3.0-alpha.1 不兼容（要求 …）」，尽管内核里这些包（dsh-commands / dsh-credentials / dsh-home-paths / dsh-host-webserver / dsh-llm / dsh-settings，均 0.3.0-alpha.1）都存在且插件实际可运行。

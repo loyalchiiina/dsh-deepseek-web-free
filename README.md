@@ -130,8 +130,6 @@ dsh plugin --profile web exec dsh-deepseek-web-free login --token-stdin
 
 ![官方网页面板](https://raw.githubusercontent.com/loyalchiiina/dsh-deepseek-web-free/main/docs/assets/showcase-panel-chat.png)
 
-![网页面板位置：悬浮球或侧边栏](https://raw.githubusercontent.com/loyalchiiina/dsh-deepseek-web-free/main/docs/assets/showcase-panel-toggle.png)
-
 ![DeepSeek Web 设置页：网页面板](https://raw.githubusercontent.com/loyalchiiina/dsh-deepseek-web-free/main/docs/assets/showcase-panel-settings.png)
 
 
