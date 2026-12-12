@@ -2,6 +2,6 @@
   "name": "dsh-deepseek-web-free",
   "meta": {
     "title": "DeepSeek Web Panel",
-    "description": "Open the official chat.deepseek.com web panel via a floating ball or the sidebar (in-DSH chat with a DeepSeek Web model was removed in 1.0.44)."
+    "description": "Open the official chat.deepseek.com web panel via a floating ball or the sidebar (in-DSH chat with a DeepSeek Web model was removed in 1.0.44). Adapts DSH 0.3.0-alpha.1 (latest)."
   }
 }

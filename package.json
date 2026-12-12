@@ -1,7 +1,7 @@
 {
   "name": "dsh-deepseek-web-free",
-  "description": "仅通过悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板（在 DSH 中直接选 DeepSeek Web 模型对话的功能自 1.0.44 起已移除）。Open the official chat.deepseek.com web panel via a floating ball and the sidebar (in-DSH chat with a DeepSeek Web model was removed in 1.0.44).",
-  "version": "1.0.46",
+  "description": "仅通过悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板（在 DSH 中直接选 DeepSeek Web 模型对话的功能自 1.0.44 起已移除）。适配 DSH 内核 0.3.0-alpha.1（最新）。Open the official chat.deepseek.com web panel via a floating ball and the sidebar (in-DSH chat with a DeepSeek Web model was removed in 1.0.44). Adapts DSH 0.3.0-alpha.1 (latest).",
+  "version": "1.0.47",
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -22,7 +22,8 @@
   "license": "MIT",
   "type": "module",
   "engines": {
-    "node": "^22.19.0 || >=24.0.0"
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
   },
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
@@ -117,12 +118,12 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": ">=4.0.1 <5.0.0-0 || >=4.0.5-alpha.1 <5.0.0-0",
-    "@deepseek-ai/dsh-commands": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
-    "@deepseek-ai/dsh-credentials": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
-    "@deepseek-ai/dsh-home-paths": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
-    "@deepseek-ai/dsh-host-webserver": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
-    "@deepseek-ai/dsh-llm": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
-    "@deepseek-ai/dsh-settings": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0",
+    "@deepseek-ai/dsh-commands": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-credentials": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-home-paths": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-host-webserver": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-settings": ">=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.4.0-0",
     "@deepseek-ai/schemastery": ">=3.18.1 <4.0.0-0 || >=3.18.5-alpha.1 <4.0.0-0",
     "react": "^18.2.0"
   },

@@ -2,6 +2,6 @@
   "name": "dsh-deepseek-web-free",
   "meta": {
     "title": "DeepSeek 网页面板",
-    "description": "仅通过悬浮球或侧边栏打开官方 chat.deepseek.com 网页面板（在 DSH 中直接选 DeepSeek Web 模型对话的功能自 1.0.44 起已移除）。"
+    "description": "仅通过悬浮球或侧边栏打开官方 chat.deepseek.com 网页面板（在 DSH 中直接选 DeepSeek Web 模型对话的功能自 1.0.44 起已移除）。适配 DSH 内核 0.3.0-alpha.1（最新）。"
   }
 }

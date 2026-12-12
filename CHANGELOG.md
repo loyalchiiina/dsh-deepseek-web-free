@@ -1,3 +1,12 @@
+## 1.0.47 (2026-12-12) — 适配内核 0.3.0-alpha.1（最新）· 插件 1.0.47：声明 engines.dsh 覆盖 0.3.x，消除「与 DSH 0.3.0-alpha.1 不兼容」误报
+
+- 根因：官方 DSH 0.3.0-alpha.1 桌面端（`@deepseek-ai/dsh-app-boot@0.3.0-alpha.1`）的兼容性判定 = `engines.dsh` 优先；无 `engines.dsh` 时逐个校验 `peerDependencies` 中 `@deepseek-ai/dsh*` 是否满足运行时版本。本插件此前无 `engines.dsh`，且 6 个 dsh peer 上限写死 `<0.3.0-0`，运行时 0.3.0-alpha.1 不满足 → 插件管理器 / 插件市场全部显示「与 DSH 0.3.0-alpha.1 不兼容（要求 …）」，尽管内核里这些包（dsh-commands / dsh-credentials / dsh-home-paths / dsh-host-webserver / dsh-llm / dsh-settings，均 0.3.0-alpha.1）都存在且插件实际可运行。
+- `package.json` 新增 `engines.dsh: ">=0.2.0-rc.1 <0.4.0-0"`，作为兼容性判定的唯一权威声明（存在该字段时 peer 不再参与判定）。
+- 6 个 dsh peer 上限同步放宽：`>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.3.0-0` → `>=0.1.7-rc.1 <0.2.0-0 || >=0.2.0-rc.1 <0.4.0-0`，使仍按 peer 判定的旧内核 / 第三方工具得到一致结论。
+- 代码零改动（lib 未重建）；README 适配版本句补充 0.3.0-alpha.x。
+- 验证：以 `@deepseek-ai/dsh-app-boot` 的 `unmetRequirements` 逻辑对运行时 0.3.0-alpha.1 复算，1.0.46 = 6 条 unmet（即用户看到的报错），1.0.47 = 0 条 unmet。
+- 生效方式：宿主端 manifest 改动，需彻底退出 DSH 客户端再启动（不是 Ctrl+R / Ctrl+Shift+R）。
+
 ## 1.0.46 (2026-11-27) — 文档去封号化 + 左下角入口与日程助手/视频墙统一 30px 紧凑几何
 
 - 文档全面去封号化：删除 README / SECURITY / INSTALL / CHANGELOG / docs 里所有「在 DSH 端直接使用会被封号 / 账号被禁言 / 风险由使用者自行承担 / 不承担任何责任」等过时描述，改为只陈述本插件功能（仅悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板；1.0.44 起已移除 DSH 内直接对话）。package.json description 与 locale zh/en 的 meta.description 同步为功能描述。

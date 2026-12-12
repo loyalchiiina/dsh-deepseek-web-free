@@ -2,9 +2,9 @@
 
 # dsh-deepseek-web-free
 
-> **功能描述**：仅保留 DSH 内悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板；1.0.44 起已移除 DSH 内直接对话功能。适配 DSH 内核 0.2.2-rc.x 与 0.2.3-alpha.x（1.0.45 起双内核鉴权兼容，官方端网页面板不再反复登录）。
+> **功能描述**：仅保留 DSH 内悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板；1.0.44 起已移除 DSH 内直接对话功能。适配 DSH 内核 0.2.2-rc.x、0.2.3-alpha.x 与 0.3.0-alpha.1（最新，1.0.47 起声明 `engines.dsh` 覆盖 0.3.x，消除「与 DSH 0.3.0-alpha.1 不兼容」误报；1.0.45 起双内核鉴权兼容，官方端网页面板不再反复登录）。
 >
-> **English**: Only the floating ball and sidebar that open the official chat.deepseek.com web panel remain; in-DSH chat was removed in 1.0.44. Adapts DSH kernels 0.2.2-rc.x and 0.2.3-alpha.x (dual-kernel auth compatibility since 1.0.45; no repeated login in the official desktop panel).
+> **English**: Only the floating ball and sidebar that open the official chat.deepseek.com web panel remain; in-DSH chat was removed in 1.0.44. Adapts DSH kernels 0.2.2-rc.x, 0.2.3-alpha.x and 0.3.0-alpha.1 (latest; `engines.dsh` covers 0.3.x since 1.0.47; dual-kernel auth compatibility since 1.0.45; no repeated login in the official desktop panel).
 
 
 **仅保留 DSH 悬浮球与侧边栏打开官方 chat.deepseek.com 网页面板 —— `y-wi/dsh-deepseek-web` 的 fork**
@@ -21,9 +21,9 @@
 请严格遵循相关使用政策，禁止将此项目用于反代等破坏系统正常运行的行为，仅限个人学习使用
 </h3>
 > [!NOTE]
-> **功能范围（中文）**：本插件只提供悬浮球与侧边栏，用于打开官方 chat.deepseek.com **网页面板**。在 DSH 中直接选 DeepSeek Web 模型对话的功能自 1.0.44 起已移除。适配 DSH 内核 0.2.2-rc.x 与 0.2.3-alpha.x（1.0.45 起双内核鉴权兼容，官方端网页面板不再反复登录）。
+> **功能范围（中文）**：本插件只提供悬浮球与侧边栏，用于打开官方 chat.deepseek.com **网页面板**。在 DSH 中直接选 DeepSeek Web 模型对话的功能自 1.0.44 起已移除。适配 DSH 内核 0.2.2-rc.x、0.2.3-alpha.x 与 0.3.0-alpha.1（最新，1.0.47 起声明 `engines.dsh` 覆盖 0.3.x，消除「与 DSH 0.3.0-alpha.1 不兼容」误报；1.0.45 起双内核鉴权兼容，官方端网页面板不再反复登录）。
 >
-> **Scope (English)**: This plugin only provides a floating ball and the sidebar that open the official chat.deepseek.com **web panel**. In-DSH chat with a DeepSeek Web model was removed in 1.0.44. Adapts DSH kernels 0.2.2-rc.x and 0.2.3-alpha.x (dual-kernel auth compatibility since 1.0.45; no repeated login in the official desktop panel).
+> **Scope (English)**: This plugin only provides a floating ball and the sidebar that open the official chat.deepseek.com **web panel**. In-DSH chat with a DeepSeek Web model was removed in 1.0.44. Adapts DSH kernels 0.2.2-rc.x, 0.2.3-alpha.x and 0.3.0-alpha.1 (latest; `engines.dsh` covers 0.3.x since 1.0.47; dual-kernel auth compatibility since 1.0.45; no repeated login in the official desktop panel).
 
 
 </div>
